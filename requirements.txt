@@ -1,0 +1,23 @@
+# Intelligent Decision Layer Dependencies
+langchain
+langchain-dashscope
+python-dotenv
+
+# Execution Engine Layer Dependencies
+playwright
+requests
+midscene
+
+# Framework Tool Layer Dependencies
+pytest
+allure-pytest
+
+# Data Management Layer Dependencies
+django
+djangorestframework
+psycopg2-binary
+
+# Other Dependencies
+beautifulsoup4
+python-docx
+markdown

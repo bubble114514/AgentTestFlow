@@ -1,0 +1,90 @@
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.status-passed,
+.status-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-failed,
+.status-error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.status-running,
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-pending {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.status-created {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.status-skipped {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-blocked {
+    background: #f5c6cb;
+    color: #721c24;
+}
+
+.priority-badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+}
+
+.priority-high {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.priority-medium {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.priority-low {
+    background: #d4edda;
+    color: #155724;
+}
+
+.type-badge {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+}
+
+.type-ui {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.type-api {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.type-unit {
+    background: #d1ecf1;
+    color: #0c5460;
+}
